@@ -1,5 +1,17 @@
-## Hi there 👋
+### Hey there! <img src="https://emojis.slackmojis.com/emojis/images/1536351075/4594/blob-wave.gif" width="25"/>
+I'm ***Rakesh***, a Software Developer based in Nepal.
 
+I design and build whatever I can imagine.
+
+My main tech stack is HTML, CSS, Tailwind, Node, React, MongoDB, Prisma.
+
+I’ve got a bunch of pinned projects, but my favorite is the [Masonry layout Image Viwer](https://jrakesh.com.np/).
+  
+     
+### Fun Facts:
+- I like tea & coffee
+- Demon Slayer is my favorite anime
+- **Hobbies:** Music, Gym, Building things
 <!--
 --simple format for readme file
 -who are you?
