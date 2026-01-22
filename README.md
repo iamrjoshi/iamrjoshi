@@ -11,7 +11,7 @@ I’ve got a bunch of pinned projects, but my favorite is the [Masonry layout Im
 ### Fun Facts:
 - I like tea & coffee
 - Demon Slayer is my favorite anime
-- **Hobbies:** Music, Gym, Building things
+- **Hobbies:** music, gym, building things
 <!--
 --simple format for readme file
 -who are you?
