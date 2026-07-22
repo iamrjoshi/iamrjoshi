@@ -5,7 +5,7 @@ I design and build whatever I can imagine.
 
 My main tech stack is HTML, CSS, Tailwind, Node, React, MongoDB, Prisma.
 
-I’ve got a bunch of pinned projects, but my favorite is the [Masonry layout Image Viwer](https://jrakesh.com.np/).
+I’ve got a bunch of pinned projects, but my favorite is the [VibeCode Editor](https://vibe.jrakesh.com.np/).
   
      
 ### Fun Facts:
