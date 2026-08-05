@@ -1,6 +1,19 @@
 <!--
 -->
 
+
+# Hi there! <img src="https://emojis.slackmojis.com/emojis/images/1536351075/4594/blob-wave.gif" width="25"/> I'm Rakesh
+
+**Full Stack Developer** · Kathmandu, Nepal · I build things for the web.
+
+⚙️ JavaScript · TypeScript · React · Next.js · Node.js · Express · Tailwind CSS · Prisma · MongoDB · PostgreSQL
+
+⚡ [VibeCode Editor](https://vibe.jrakesh.com.np/) An AI-powered in-browser IDE
+
+🤝 [GitHub](https://github.com/iamrjoshi) · [Website](https://jrakesh.com.np) · [LinkedIn](https://linkedin.com/in/iamrjoshi) · [Email](mailto:hi@jrakesh.com.np)
+
+✨ Coffee · Anime · Music · Gym
+<!--
 <h1 align="center"><img src="https://emojis.slackmojis.com/emojis/images/1536351075/4594/blob-wave.gif" width="28"/> Hi, I'm Rakesh</h1>
 
 <p align="center"><b>Full Stack Developer</b> · Kathmandu, Nepal<br/>
@@ -29,6 +42,7 @@
 
 <h3 align="center">✨ Beyond Code</h3>
 <p align="center">Coffee · Anime · Music · Gym</p>
+-->
 
 <!--
 ### Hey there! <img src="https://emojis.slackmojis.com/emojis/images/1536351075/4594/blob-wave.gif" width="25"/>
