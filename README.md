@@ -6,7 +6,7 @@
 
 **Full Stack Developer** · Kathmandu, Nepal · I build things for the web.
 
-⚙️ JavaScript · TypeScript · React · Next.js · Node.js · Express · Tailwind CSS · Prisma · MongoDB · PostgreSQL
+⚙️ ``` JavaScript``` · ``` TypeScript``` · ``` React``` · ``` Next.js``` · ``` Node.js``` · ``` Express``` · ``` Tailwind CSS``` · ``` Prisma``` · ``` MongoDB``` · ``` PostgreSQL```
 
 ⚡ [VibeCode Editor](https://vibe.jrakesh.com.np/) An AI-powered in-browser IDE
 
