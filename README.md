@@ -8,7 +8,7 @@ I build things for the web.
 JavaScript · TypeScript · React · Next.js · Node.js · Express · MongoDB · PostgreSQL · Prisma · Tailwind
 
 ### Featured
-[Vibe Code Editor](https://vibe.jrakesh.com.np/) — AI-powered in-browser IDE
+[Vibe Code Editor](https://vibe.jrakesh.com.np/)  AI-powered in-browser IDE
 
 ### Connect
 [GitHub](https://github.com/iamrjoshi) · [Website](https://jrakesh.com.np) · [LinkedIn](https://linkedin.com/in/iamrjoshi) · [Email](mailto:hi@jrakesh.com.np)
